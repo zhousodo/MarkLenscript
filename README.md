@@ -28,6 +28,7 @@
 支持 JPEG / PNG / RAW（HEIC 请先转成 JPEG），可一次载入多张照片批量处理、**逐张**全分辨率导出。
 「显示内容」的五项——机型 / 镜头 / 拍摄参数 / 日期·署名 / 品牌 Logo——在全部 47 套样式上都能
 逐项开关；中文机型与中文署名在全部样式上都能正常显示。
+水印里的固定文字一律为英文，只有你自己输入的署名与机型可以是中文。
 
 功能对标 [Semi-Utils](https://github.com/leslievan/semi-utils)，是在其基础上用
 Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
@@ -61,13 +62,13 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 | <img src="images/styles/black-gallery.jpg" alt="照片水印样式：黑框画廊，黑色画廊卡纸作品集"> **黑框画廊** | <img src="images/styles/minimal.jpg" alt="照片水印样式：简约，轻量字体大留白"> **简约** | <img src="images/styles/film-stamp.jpg" alt="照片水印样式：胶片，右下角橙色胶片戳日期"> **胶片** |
 | <img src="images/styles/magazine.jpg" alt="照片水印样式：杂志，极简底栏大留白杂志封面"> **杂志** | <img src="images/styles/centered-caption.jpg" alt="照片水印样式：居中题注，白色相框画廊标签"> **居中题注** | <img src="images/styles/dark-polaroid.jpg" alt="照片水印样式：暗色拍立得，暖调深色相纸复古胶片"> **暗色拍立得** |
 | <img src="images/styles/floating-label.jpg" alt="照片水印样式：浮签，左下角浮签式淡字直印"> **浮签** | <img src="images/styles/corner-label.jpg" alt="照片水印样式：角标，左上角机型日期小字"> **角标** | <img src="images/styles/minimal-centered.jpg" alt="照片水印样式：极简中置，品牌Logo机型居中白字"> **极简中置** |
-| <img src="images/styles/centered-two-line.jpg" alt="照片水印样式：中置双行，Logo机型参数双行居中"> **中置双行** | <img src="images/styles/kodak-35mm-film.jpg" alt="照片水印样式：柯达胶片，135胶片条齿孔柯达黄"> **柯达胶片** | <img src="images/styles/medium-format-film.jpg" alt="照片水印样式：中画幅胶片，120圆角黑框竖排KODAK帧号"> **中画幅胶片** |
-| <img src="images/styles/minimal-zine.jpg" alt="照片水印样式：极简刊物，独立刊物海报式超大机型标题与朱红色块"> **极简刊物** | <img src="images/styles/zine-cutout.jpg" alt="照片水印样式：纸片浮贴，左下角压痕纸卡与朱红索引条"> **纸片浮贴** | <img src="images/styles/indigo-night.jpg" alt="照片水印样式：靛夜，靛蓝底栏配琥珀等宽参数，蓝调时刻与夜景的冷暖互补"> **靛夜** |
+| <img src="images/styles/centered-two-line.jpg" alt="照片水印样式：中置双行，Logo机型参数双行居中"> **中置双行** | <img src="images/styles/minimal-zine.jpg" alt="照片水印样式：极简刊物，独立刊物海报式超大机型标题与朱红色块"> **极简刊物** | <img src="images/styles/zine-cutout.jpg" alt="照片水印样式：纸片浮贴，左下角压痕纸卡与朱红索引条"> **纸片浮贴** |
+| <img src="images/styles/kodak-35mm-film.jpg" alt="照片水印样式：柯达胶片，135胶片条齿孔柯达黄"> **柯达胶片** | <img src="images/styles/medium-format-film.jpg" alt="照片水印样式：中画幅胶片，120圆角黑框竖排KODAK帧号"> **中画幅胶片** | <img src="images/styles/indigo-night.jpg" alt="照片水印样式：靛夜，靛蓝底栏配琥珀等宽参数，蓝调时刻与夜景的冷暖互补"> **靛夜** |
 | <img src="images/styles/darkroom.jpg" alt="照片水印样式：暗房，近黑卡纸配安全灯红单色字，黑白片与胶片扫描的暗房质感"> **暗房** | <img src="images/styles/museum-label.jpg" alt="照片水印样式：展签，暖白纸配左对齐四行墨字，像美术馆作品旁的展签"> **展签** | <img src="images/styles/keyline-print.jpg" alt="照片水印样式：黑线白卡，钡地冷白卡纸配一圈黑压线，高调片与雪景的边缘不再融掉"> **黑线白卡** |
-| <img src="images/styles/cine-subtitle.jpg" alt="照片水印样式：字幕，上下黑边配中文字幕行，电影感直印，拍摄日期是主视觉"> **字幕** | <img src="images/styles/slim-bar.jpg" alt="照片水印样式：细栏，极薄浅色底栏，左机型右参数与署名"> **细栏** | <img src="images/styles/slim-bar-dark.jpg" alt="照片水印样式：细栏深色，极薄深色底栏，左机型右参数与署名"> **细栏深色** |
-| <img src="images/styles/split-bar.jpg" alt="照片水印样式：拼色，赭石色块放机型镜头，奶油底栏放参数与日期署名"> **拼色** | <img src="images/styles/seal-note.jpg" alt="照片水印样式：月白印笺，月白冷纸配双细线，右端一枚朱砂「摄」字名章"> **月白印笺** | <img src="images/styles/viewfinder-osd.jpg" alt="照片水印样式：取景器，四角取景框与合焦绿点，机型署名嵌在上两角，曝光参数居中直印"> **取景器** |
+| <img src="images/styles/cine-subtitle.jpg" alt="照片水印样式：字幕，上下黑边配英文字幕行，电影感直印，拍摄日期是主视觉"> **字幕** | <img src="images/styles/slim-bar.jpg" alt="照片水印样式：细栏，极薄浅色底栏，左机型右参数与署名"> **细栏** | <img src="images/styles/slim-bar-dark.jpg" alt="照片水印样式：细栏深色，极薄深色底栏，左机型右参数与署名"> **细栏深色** |
+| <img src="images/styles/split-bar.jpg" alt="照片水印样式：拼色，赭石色块放机型镜头，奶油底栏放参数与日期署名"> **拼色** | <img src="images/styles/seal-note.jpg" alt="照片水印样式：月白印笺，月白冷纸配双细线，署名后钤一枚无字朱砂小印"> **月白印笺** | <img src="images/styles/viewfinder-osd.jpg" alt="照片水印样式：取景器，四角取景框与合焦绿点，机型署名嵌在上两角，曝光参数居中直印"> **取景器** |
 | <img src="images/styles/generic-film-rebate.jpg" alt="照片水印样式：无品牌片基，无品牌 135 片基，齿孔、片基字样与帧号"> **无品牌片基** | <img src="images/styles/book-cover.jpg" alt="照片水印样式：封面，上下墨绿色带，机型拉开字距当书名，像一本旧平装书的封面"> **封面** | <img src="images/styles/sage-line.jpg" alt="照片水印样式：苔纸一行，冷调苔纸边框，一条苔绿短线下压一行居中题注"> **苔纸一行** |
-| <img src="images/styles/receipt.jpg" alt="照片水印样式：小票，热敏小票式的标签值表格，曝光那行用荧光笔划一道"> **小票** | <img src="images/styles/blueprint.jpg" alt="照片水印样式：蓝图，藏青图纸配工程图签，右下角框格里排机型、镜头与四格参数"> **蓝图** | <img src="images/styles/day-stamp.jpg" alt="照片水印样式：日签，大号日期数字配朱红年月，像一页撕下来的日历"> **日签** |
+| <img src="images/styles/receipt.jpg" alt="照片水印样式：小票，热敏小票式的标签值表格，等宽字排曝光参数，底部一行条码"> **小票** | <img src="images/styles/blueprint.jpg" alt="照片水印样式：蓝图，藏青图纸配工程图签，右下角框格里排机型、镜头与四格参数"> **蓝图** | <img src="images/styles/day-stamp.jpg" alt="照片水印样式：日签，大号日期数字配朱红年月，像一页撕下来的日历"> **日签** |
 | <img src="images/styles/obi-strip.jpg" alt="照片水印样式：侧标，左侧一条日式「帯」纸标，柿色年份块下竖排拍摄参数"> **侧标** | <img src="images/styles/side-panel.jpg" alt="照片水印样式：侧栏，右侧浅色规格台账，机型镜头居顶，四项曝光数据逐行罗列"> **侧栏** | <img src="images/styles/side-panel-dark.jpg" alt="照片水印样式：侧栏深色，侧栏的深色版，配高调画面与暗调成组作品"> **侧栏深色** |
 | <img src="images/styles/spec-chips.jpg" alt="照片水印样式：参数签，四枚胶囊标签装曝光参数，焦距那枚反色作重音"> **参数签** | <img src="images/styles/palette-strip.jpg" alt="照片水印样式：色谱，白色底栏，左侧五枚照片主色色块，右侧机型 / 参数 / 日期署名"> **色谱** | |
 
