@@ -2,7 +2,7 @@
 
 # 镜笺 Lenscript
 
-**跨平台照片 EXIF 水印 / 边框工具 —— 26 套样式，一套纯 Rust 引擎驱动 5 个客户端**
+**跨平台照片 EXIF 水印 / 边框工具 —— 47 套样式，一套纯 Rust 引擎驱动 5 个客户端**
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/在线使用-mark.lenscript.cn-brightgreen)](https://mark.lenscript.cn)
@@ -11,7 +11,7 @@
 **[English](README.en.md)** ｜ 简体中文
 
 **这是镜笺的展示仓库**（只放介绍与图片，不含源代码）。
-源代码在 **[github.com/zhousodo/lenscript](https://github.com/zhousodo/lenscript)**。
+使用问题、建议与样片交流请到 **[本仓库的 Issues](https://github.com/zhousodo/MarkLenscript/issues)**。
 
 **在线使用：[https://mark.lenscript.cn](https://mark.lenscript.cn)**
 
@@ -22,8 +22,12 @@
 ## 这是什么
 
 镜笺给你的照片加上一条好看的 EXIF 信息栏或边框——相机型号、镜头、光圈快门 ISO、
-拍摄时间、你的署名，再配上品牌 Logo。24 套内置样式，一套纯 Rust 引擎驱动，
+拍摄时间、你的署名，再配上品牌 Logo。47 套内置样式，一套纯 Rust 引擎驱动，
 不覆盖原文件、不降低分辨率：JPEG 以质量 100 + 4:4:4 重编码，PNG 像素无损。
+
+支持 JPEG / PNG / RAW（HEIC 请先转成 JPEG），可一次载入多张照片批量处理、**逐张**全分辨率导出。
+「显示内容」的五项——机型 / 镜头 / 拍摄参数 / 日期·署名 / 品牌 Logo——在全部 47 套样式上都能
+逐项开关；中文机型与中文署名在全部样式上都能正常显示。
 
 功能对标 [Semi-Utils](https://github.com/leslievan/semi-utils)，是在其基础上用
 Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
@@ -46,7 +50,7 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 镜笺包含一个**默认开启（可在设置中关闭）的匿名使用统计**：只发送功能使用次数这类计数，
 不会发送照片、文件名或拍摄信息，也不会在你的设备上存储任何标识符。
 
-## 样式一览（26 套内置，同一张照片真实渲染）
+## 样式一览（47 套内置，同一张照片真实渲染）
 
 | | | |
 |:---:|:---:|:---:|
@@ -58,7 +62,14 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 | <img src="images/styles/magazine.jpg" alt="照片水印样式：杂志，极简底栏大留白杂志封面"> **杂志** | <img src="images/styles/centered-caption.jpg" alt="照片水印样式：居中题注，白色相框画廊标签"> **居中题注** | <img src="images/styles/dark-polaroid.jpg" alt="照片水印样式：暗色拍立得，暖调深色相纸复古胶片"> **暗色拍立得** |
 | <img src="images/styles/floating-label.jpg" alt="照片水印样式：浮签，左下角浮签式淡字直印"> **浮签** | <img src="images/styles/corner-label.jpg" alt="照片水印样式：角标，左上角机型日期小字"> **角标** | <img src="images/styles/minimal-centered.jpg" alt="照片水印样式：极简中置，品牌Logo机型居中白字"> **极简中置** |
 | <img src="images/styles/centered-two-line.jpg" alt="照片水印样式：中置双行，Logo机型参数双行居中"> **中置双行** | <img src="images/styles/kodak-35mm-film.jpg" alt="照片水印样式：柯达胶片，135胶片条齿孔柯达黄"> **柯达胶片** | <img src="images/styles/medium-format-film.jpg" alt="照片水印样式：中画幅胶片，120圆角黑框竖排KODAK帧号"> **中画幅胶片** |
-| <img src="images/styles/minimal-zine.jpg" alt="照片水印样式：极简刊物，独立刊物海报式超大机型标题与朱红色块"> **极简刊物** | <img src="images/styles/zine-cutout.jpg" alt="照片水印样式：纸片浮贴，左下角压痕纸卡与朱红索引条"> **纸片浮贴** | |
+| <img src="images/styles/minimal-zine.jpg" alt="照片水印样式：极简刊物，独立刊物海报式超大机型标题与朱红色块"> **极简刊物** | <img src="images/styles/zine-cutout.jpg" alt="照片水印样式：纸片浮贴，左下角压痕纸卡与朱红索引条"> **纸片浮贴** | <img src="images/styles/indigo-night.jpg" alt="照片水印样式：靛夜，靛蓝底栏配琥珀等宽参数，蓝调时刻与夜景的冷暖互补"> **靛夜** |
+| <img src="images/styles/darkroom.jpg" alt="照片水印样式：暗房，近黑卡纸配安全灯红单色字，黑白片与胶片扫描的暗房质感"> **暗房** | <img src="images/styles/museum-label.jpg" alt="照片水印样式：展签，暖白纸配左对齐四行墨字，像美术馆作品旁的展签"> **展签** | <img src="images/styles/keyline-print.jpg" alt="照片水印样式：黑线白卡，钡地冷白卡纸配一圈黑压线，高调片与雪景的边缘不再融掉"> **黑线白卡** |
+| <img src="images/styles/cine-subtitle.jpg" alt="照片水印样式：字幕，上下黑边配中文字幕行，电影感直印，拍摄日期是主视觉"> **字幕** | <img src="images/styles/slim-bar.jpg" alt="照片水印样式：细栏，极薄浅色底栏，左机型右参数与署名"> **细栏** | <img src="images/styles/slim-bar-dark.jpg" alt="照片水印样式：细栏深色，极薄深色底栏，左机型右参数与署名"> **细栏深色** |
+| <img src="images/styles/split-bar.jpg" alt="照片水印样式：拼色，赭石色块放机型镜头，奶油底栏放参数与日期署名"> **拼色** | <img src="images/styles/seal-note.jpg" alt="照片水印样式：月白印笺，月白冷纸配双细线，右端一枚朱砂「摄」字名章"> **月白印笺** | <img src="images/styles/viewfinder-osd.jpg" alt="照片水印样式：取景器，四角取景框与合焦绿点，机型署名嵌在上两角，曝光参数居中直印"> **取景器** |
+| <img src="images/styles/generic-film-rebate.jpg" alt="照片水印样式：无品牌片基，无品牌 135 片基，齿孔、片基字样与帧号"> **无品牌片基** | <img src="images/styles/book-cover.jpg" alt="照片水印样式：封面，上下墨绿色带，机型拉开字距当书名，像一本旧平装书的封面"> **封面** | <img src="images/styles/sage-line.jpg" alt="照片水印样式：苔纸一行，冷调苔纸边框，一条苔绿短线下压一行居中题注"> **苔纸一行** |
+| <img src="images/styles/receipt.jpg" alt="照片水印样式：小票，热敏小票式的标签值表格，曝光那行用荧光笔划一道"> **小票** | <img src="images/styles/blueprint.jpg" alt="照片水印样式：蓝图，藏青图纸配工程图签，右下角框格里排机型、镜头与四格参数"> **蓝图** | <img src="images/styles/day-stamp.jpg" alt="照片水印样式：日签，大号日期数字配朱红年月，像一页撕下来的日历"> **日签** |
+| <img src="images/styles/obi-strip.jpg" alt="照片水印样式：侧标，左侧一条日式「帯」纸标，柿色年份块下竖排拍摄参数"> **侧标** | <img src="images/styles/side-panel.jpg" alt="照片水印样式：侧栏，右侧浅色规格台账，机型镜头居顶，四项曝光数据逐行罗列"> **侧栏** | <img src="images/styles/side-panel-dark.jpg" alt="照片水印样式：侧栏深色，侧栏的深色版，配高调画面与暗调成组作品"> **侧栏深色** |
+| <img src="images/styles/spec-chips.jpg" alt="照片水印样式：参数签，四枚胶囊标签装曝光参数，焦距那枚反色作重音"> **参数签** | <img src="images/styles/palette-strip.jpg" alt="照片水印样式：色谱，白色底栏，左侧五枚照片主色色块，右侧机型 / 参数 / 日期署名"> **色谱** | |
 
 > 展示图为压缩预览；实际导出为全分辨率原质量。样张由 CLI 用同一张测试照片真实渲染生成。
 
@@ -72,7 +83,7 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 镜笺由一名热爱摄影的学生独立开发和维护。
 
 - **QQ 交流群：824558022** —— 交流反馈、问题排查、样片共创，欢迎加入。
-- 觉得好用请去源代码仓库 [github.com/zhousodo/lenscript](https://github.com/zhousodo/lenscript)
+- 觉得好用请给本仓库 [github.com/zhousodo/MarkLenscript](https://github.com/zhousodo/MarkLenscript)
   点一个 ⭐ **Star**——这是对独立开发者最直接的支持。
 
 项目会继续免费使用；如果镜笺曾帮你更体面地分享一张照片，可自愿打赏支持服务器、
@@ -94,8 +105,8 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 ## 关于本仓库
 
 本仓库是镜笺面向用户的展示门面，只包含 README 与图片，**不含任何源代码**。
-源代码、开发文档与工程细节都在 **[github.com/zhousodo/lenscript](https://github.com/zhousodo/lenscript)**。
+源代码与开发文档暂未公开，这里只维护面向用户的介绍与样张。
 
-镜笺源码为 Apache-2.0 衍生项目（基于 Semi-Utils，Apache-2.0），完整许可条款见源码仓库；
+镜笺源码为 Apache-2.0 衍生项目（基于 Semi-Utils，Apache-2.0）；
 本展示仓库中的文字与图片同样以 [Apache-2.0 许可](LICENSE) 提供。品牌 Logo 为各自商标，
 仅用于示例，不代表镜笺与相关厂商有任何合作关系。
