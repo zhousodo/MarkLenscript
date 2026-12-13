@@ -14,7 +14,7 @@
 **这是专业摄影边框水印 FocaFrame 的展示仓库**（只放介绍与图片，不含源代码）。
 使用问题、建议与样片交流请到 **[本仓库的 Issues](https://github.com/zhousodo/MarkLenscript/issues)**。
 
-**在线使用：[mark.lenscript.cn](https://mark.lenscript.cn/)** ｜ **iOS / iPadOS（v1.1.3）：[Apple App Store（海外区）](https://apps.apple.com/app/id6832382348)** ｜ **产品介绍：[光子方程 FocaFrame 专页](https://lenscript.cn/products/mark/)** ｜ **配套暗房调色：[ToneDeck 2.0](https://tonedeck.lenscript.cn/)**
+**在线使用：[mark.lenscript.cn](https://mark.lenscript.cn/)**（[English](https://mark.lenscript.cn/en/)） ｜ **iOS / iPadOS（v1.1.3）：[Apple App Store（海外区）](https://apps.apple.com/app/id6832382348)** ｜ **光子方程官网：[lenscript.cn](https://lenscript.cn/)** ｜ **免费摄影实验室：[lenscript.cn/lab/](https://lenscript.cn/lab/)** ｜ **配套暗房调色：[ToneDeck 2.0](https://tonedeck.lenscript.cn/)**
 
 <img src="images/hero.jpg" width="640" alt="专业摄影边框水印 FocaFrame 相机照片 EXIF 水印示例：奶油底签样式，机型、镜头、拍摄参数、日期署名与品牌 Logo">
 
@@ -81,14 +81,15 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 
 ## 在线体验与官方入口
 
-- **网页版免费即用**：**[https://mark.lenscript.cn/](https://mark.lenscript.cn/)** —— 浏览器打开即用，无需安装，全部 55 款样式本地 WASM 渲染，照片永不离开设备。
+- **网页版免费即用**：**[https://mark.lenscript.cn/](https://mark.lenscript.cn/)**（[English](https://mark.lenscript.cn/en/)）—— 浏览器打开即用，无需安装，全部 55 款样式本地 WASM 渲染，照片永不离开设备（[6 款主流 EXIF 边框工具客观对比](https://mark.lenscript.cn/compare/)）。
 - **iOS / iPadOS 官方版（v1.1.3）**：**[Apple App Store（id6832382348）](https://apps.apple.com/app/id6832382348)** —— 原生保留 iPhone HEIC 拍摄参数、相册多图批量导出、9 款经典样式免登录永久免费（注：目前上架于海外 / 全球 Apple App Store，中国大陆区商店暂未上架）。
-- **产品官网与详细文档**：**[光子方程 FocaFrame 产品页](https://lenscript.cn/products/mark/)** —— 查看平台支持状态、隐私说明与摄影教程。
-- **配套调色暗房**：**[ToneDeck 2.0 电影胶片调色与 3D LUT 工坊](https://tonedeck.lenscript.cn/)**（[中文专区](https://tonedeck.lenscript.cn/zh)）—— 同源本地 WebGL2 调色暗房，45 款相机 Log、66 款 33³ 胶片 LUT，调色完成后无缝衔接 FocaFrame 添加 EXIF 边框。
+- **官网主站与产品专页**：**[光子方程 Lenscript 官网](https://lenscript.cn/)**（[English Hub](https://lenscript.cn/en/)）· **[FocaFrame 产品专页](https://lenscript.cn/products/mark/)** —— 查看平台支持状态、隐私说明与摄影教程。
+- **配套调色暗房**：**[ToneDeck 2.0 电影胶片调色与 3D LUT 工坊](https://tonedeck.lenscript.cn/)**（[中文专区](https://tonedeck.lenscript.cn/zh) · [买断定价](https://tonedeck.lenscript.cn/pricing)）—— 同源本地 WebGL2 调色暗房，45 款相机 Log、66 款 33³ 胶片 LUT，调色完成后无缝衔接 FocaFrame 添加 EXIF 边框。
+- **免费零上传摄影实验室**：**[lenscript.cn/lab/](https://lenscript.cn/lab/)** —— [浏览器本地快门次数查询](https://lenscript.cn/lab/shutter-count/)、[EXIF / GPS 隐私体检与剥离](https://lenscript.cn/lab/exif/)、[166 款相机无线协议开放研究](https://lenscript.cn/lab/camera-protocols-2026/)、[SolPin NOAA 日出与银河规划器](https://lenscript.cn/products/solpin/sun/)。
 
 ## 光子方程 Lenscript 全矩阵（9 款核心移动应用 + ToneDeck）
 
-FocaFrame 隶属 **[光子方程 Lenscript](https://lenscript.cn/products/)** 本地优先创作工具矩阵，全线坚持零原片上传与独立隔离架构（其中 7 款 iOS 已上架全球海外 Apple App Store，2 款当前处于 Apple 审核排队中且 Android / 网页版已可用）：
+FocaFrame 隶属 **[光子方程 Lenscript](https://lenscript.cn/)** 本地优先创作工具矩阵（[全部产品](https://lenscript.cn/products/)），全线坚持零原片上传与独立隔离架构（其中 7 款 iOS 已上架全球海外 Apple App Store，2 款当前处于 Apple 审核排队中且 Android / 网页版已可用）：
 
 | 产品 | 定位与核心能力 | iOS / 移动端状态 | 官方入口 |
 |---|---|---|---|
@@ -105,11 +106,11 @@ FocaFrame 隶属 **[光子方程 Lenscript](https://lenscript.cn/products/)** �
 
 ## 交流与支持
 
-专业摄影边框水印 FocaFrame 由一名热爱摄影的学生独立开发和维护。
+专业摄影边框水印 FocaFrame 由 **[光子方程 Lenscript](https://lenscript.cn/)** 独立开发团队开发和维护，专注零云端上传、无强制订阅的本地优先摄影工具。
 
-- **QQ 交流群：824558022** —— 交流反馈、问题排查、样片共创，欢迎加入。
+- **QQ 交流群：824558022** —— 交流反馈、问题排查、样片共创，欢迎加入；海外反馈可发邮件至 `donaldkuke@gmail.com` 或提交 [GitHub Issues](https://github.com/zhousodo/MarkLenscript/issues)。
 - 觉得好用请给本仓库 [github.com/zhousodo/MarkLenscript](https://github.com/zhousodo/MarkLenscript)
-  点一个 ⭐ **Star**——这是对独立开发者最直接的支持。
+  点一个 ⭐ **Star**，或按需支持 **[FocaFrame iOS 买断版](https://apps.apple.com/app/id6832382348)** 与 **[ToneDeck 2.0 一次性买断](https://tonedeck.lenscript.cn/pricing)** —— 这是对独立团队最直接的支持。
 
 网页版与命令行会继续免费开放使用；如果 FocaFrame 曾帮你更体面地分享一张照片，可自愿打赏支持服务器、
 域名、测试设备和多平台适配成本。支持不影响任何功能，未成年人请先征得监护人同意。

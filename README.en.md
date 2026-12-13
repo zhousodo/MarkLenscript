@@ -14,7 +14,7 @@
 **This is the showcase repository for FocaFrame** (README and images only, no source code).
 Questions, feedback and sample sharing go to **[this repository's Issues](https://github.com/zhousodo/MarkLenscript/issues)**.
 
-**Try online: [mark.lenscript.cn](https://mark.lenscript.cn/)** ([English](https://mark.lenscript.cn/en/)) · **iOS / iPadOS (v1.1.3): [Apple App Store](https://apps.apple.com/app/id6832382348)** · **Product Page: [lenscript.cn/en/products/mark/](https://lenscript.cn/en/products/mark/)** · **Companion Grading Studio: [ToneDeck 2.0](https://tonedeck.lenscript.cn/)**
+**Try online (English): [mark.lenscript.cn/en/](https://mark.lenscript.cn/en/)** ([中文版](https://mark.lenscript.cn/)) · **iOS / iPadOS (v1.1.3): [Apple App Store](https://apps.apple.com/app/id6832382348)** · **Lenscript Hub: [lenscript.cn/en/](https://lenscript.cn/en/)** · **Free Photography Lab: [lenscript.cn/en/lab/](https://lenscript.cn/en/lab/)** · **Film Grading Studio: [ToneDeck 2.0](https://tonedeck.lenscript.cn/)**
 
 <img src="images/hero.jpg" width="640" alt="FocaFrame photo EXIF border example: cream caption style with camera model, lens, exposure parameters, date, signature and brand mark">
 
@@ -87,14 +87,15 @@ metadata, and no device identifier is stored on your machine.
 
 ## Try it online & official links
 
-- **Free Web App (WebAssembly)**: **[https://mark.lenscript.cn/](https://mark.lenscript.cn/)** ([English](https://mark.lenscript.cn/en/)) — open in any browser, no install needed, all 55 styles processed locally with zero uploads.
-- **iOS / iPadOS App (v1.1.3)**: **[Apple App Store (`id6832382348`)](https://apps.apple.com/app/id6832382348)** — native HEIC EXIF retention, multi-photo batch export, and 9 free-forever classic styles (no login required).
-- **Official Product Page & Guides**: **[lenscript.cn/en/products/mark/](https://lenscript.cn/en/products/mark/)** ([中文页](https://lenscript.cn/products/mark/)) — full platform availability, privacy details, and framing guides.
-- **Companion Film Grading Studio**: **[ToneDeck 2.0 (`tonedeck.lenscript.cn`)](https://tonedeck.lenscript.cn/)** — 100% browser-local WebGL2 film darkroom (45 camera Log spaces, 66 33³ film & OKLCh LUTs) by the same Lenscript team; grade your stills first, then frame them in FocaFrame.
+- **Free Web App (WebAssembly)**: **[https://mark.lenscript.cn/en/](https://mark.lenscript.cn/en/)** ([中文](https://mark.lenscript.cn/)) — open in any browser, no install needed, all 55 styles processed locally with zero uploads ([Honest 6-Tool EXIF Frame Comparison](https://mark.lenscript.cn/en/compare/)).
+- **iOS / iPadOS App (v1.1.3)**: **[Apple App Store (`id6832382348`)](https://apps.apple.com/app/id6832382348)** — native HEIC EXIF retention, multi-photo batch export, and 9 free-forever classic styles (no login required; global storefronts outside Mainland China).
+- **Official Product Page & Lenscript Hub**: **[lenscript.cn/en/](https://lenscript.cn/en/)** · **[FocaFrame Product Guide](https://lenscript.cn/en/products/mark/)** — full platform availability, privacy details, and framing guides.
+- **Companion Film Grading Studio**: **[ToneDeck 2.0 (`tonedeck.lenscript.cn`)](https://tonedeck.lenscript.cn/)** — 100% browser-local WebGL2 film darkroom (45 camera Log spaces, ACES 1.3 + MIT AgX, 66 33³ LUTs, 21 export formats; optional `$9 / $49` one-time buyout, zero subscriptions — see [8-Tool Film Emulation Comparison](https://tonedeck.lenscript.cn/compare/best-film-emulation-tools-2026)).
+- **Free Zero-Upload Photography Lab**: **[lenscript.cn/en/lab/](https://lenscript.cn/en/lab/)** — [Browser Shutter Count Checker](https://lenscript.cn/en/lab/shutter-count/), [EXIF/GPS Privacy Inspector](https://lenscript.cn/en/lab/exif/), [166-Camera Wireless Protocol Study (CC-BY-4.0)](https://lenscript.cn/en/lab/camera-protocols-2026/), and [SolPin NOAA Sun & Milky Way Planner](https://lenscript.cn/en/products/solpin/sun/).
 
 ## Lenscript Ecosystem (9 Mobile Apps + ToneDeck 2.0)
 
-FocaFrame is part of the **[Lenscript](https://lenscript.cn/en/products/)** local-first software matrix (7 mobile apps currently live on global Apple App Store storefronts outside Mainland China; 2 currently pending Apple App Store review with Android/Web available):
+FocaFrame is part of the **[Lenscript](https://lenscript.cn/en/)** local-first software matrix ([all products](https://lenscript.cn/en/products/) — 7 mobile apps currently live on global Apple App Store storefronts outside Mainland China; 2 currently pending Apple App Store review with Android/Web available):
 
 | App | What it does | iOS / Platform Status | Official Links |
 |---|---|---|---|
@@ -111,17 +112,15 @@ FocaFrame is part of the **[Lenscript](https://lenscript.cn/en/products/)** loca
 
 ## Community & support
 
-FocaFrame is built and maintained by a single student who loves photography.
+FocaFrame is built and maintained by **[Lenscript (光子方程)](https://lenscript.cn/en/)**, an independent developer team focused on local-first photography software with zero cloud uploads and zero mandatory subscriptions.
 
-- **QQ group: 824558022** — questions, feedback, troubleshooting, and sample sharing.
-- If you find it useful, please star this repository
-  [github.com/zhousodo/MarkLenscript](https://github.com/zhousodo/MarkLenscript) ⭐ — that is
-  the most direct way to support an independent developer.
+- **Issues & Feedback**: Open a thread in **[GitHub Issues](https://github.com/zhousodo/MarkLenscript/issues)** or email `donaldkuke@gmail.com`.
+- **QQ Community (CN)**: `824558022` — questions, feedback, troubleshooting, and sample sharing.
+- **Support Independent Development**:
+  - Star **[github.com/zhousodo/MarkLenscript](https://github.com/zhousodo/MarkLenscript)** ⭐ to help other photographers discover the tool.
+  - Try the optional one-time buyout in **[FocaFrame iOS (`id6832382348`)](https://apps.apple.com/app/id6832382348)** or **[ToneDeck 2.0 Film LUT Studio](https://tonedeck.lenscript.cn/pricing)** (`$9` Creator Pack / `$49` Founder Pass, zero subscriptions).
 
-The web and CLI editions stay free to use. If FocaFrame ever helped you share a photo you were proud
-of, an optional tip helps cover servers, domains, test devices, and multi-platform work.
-Tipping unlocks nothing — every feature stays available either way. Minors should ask a
-guardian first.
+The web and CLI editions stay free to use. Optional tipping (China regional WeChat / Alipay) unlocks nothing — every free feature stays available either way. Minors should ask a guardian first.
 
 <div align="center">
 
