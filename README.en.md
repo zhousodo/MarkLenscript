@@ -92,6 +92,23 @@ metadata, and no device identifier is stored on your machine.
 - **Official Product Page & Guides**: **[lenscript.cn/en/products/mark/](https://lenscript.cn/en/products/mark/)** ([中文页](https://lenscript.cn/products/mark/)) — full platform availability, privacy details, and framing guides.
 - **Companion Film Grading Studio**: **[ToneDeck 2.0 (`tonedeck.lenscript.cn`)](https://tonedeck.lenscript.cn/)** — 100% browser-local WebGL2 film darkroom (45 camera Log spaces, 66 33³ film & OKLCh LUTs) by the same Lenscript team; grade your stills first, then frame them in FocaFrame.
 
+## Lenscript Ecosystem (9 Mobile Apps + ToneDeck 2.0)
+
+FocaFrame is part of the **[Lenscript](https://lenscript.cn/en/products/)** local-first software matrix (7 mobile apps currently live on global Apple App Store storefronts outside Mainland China; 2 currently pending Apple App Store review with Android/Web available):
+
+| App | What it does | iOS / Platform Status | Official Links |
+|---|---|---|---|
+| **FocaFrame** | 55 gallery & film EXIF photo borders via pure-Rust engine with mandatory GPS strip | Live on Global App Store (`v1.1.3`) · Web / Android | [Web](https://mark.lenscript.cn/en/) · [App Store](https://apps.apple.com/app/id6832382348) |
+| **Zlens** | 166-camera wireless remote, live view LUT monitor & full-size RAW transfer | Live on Global App Store (`v0.0.57`) · Android | [Product Page](https://lenscript.cn/en/products/zlens/) · [App Store](https://apps.apple.com/app/id6829698468) |
+| **Zimuth** | Apache-2.0 Nikon Z Wi-Fi / USB-C / UVC field monitor (verified on ZR, Z9, Z5II) | Live on Global App Store (`v1.0.0`) · Android | [Product Page](https://lenscript.cn/en/products/zimuth/) · [App Store](https://apps.apple.com/app/id6840709103) |
+| **Zpocket** | Independent wireless monitor, teleprompter & LUT studio for Osmo Pocket 4 Pro/4/3/Nano | Live on Global App Store (`v0.4.4`) · Android | [Product Page](https://lenscript.cn/en/products/zpocket/) · [App Store](https://apps.apple.com/app/id6840709651) |
+| **KataPose** | 108 live AR portrait pose guides across 34 scenes, 459 offline voice cues & film darkroom | Live on Global App Store (`v1.3.4`) · Android | [Product Page](https://lenscript.cn/en/products/katapose/) · [App Store](https://apps.apple.com/app/id6839091223) |
+| **PopWalk** | Offline 3D miniature street photo-walk journal & 60fps reels from camera roll EXIF | Live on Global App Store (`v1.1.3`) · Android | [Product Page](https://lenscript.cn/en/products/buji/) · [App Store](https://apps.apple.com/app/id6840709245) |
+| **PinWake** | Saved-place map (30+ platform link parsing + 10-screenshot OCR) & 200m walking radar | Live on Global App Store (`v1.0.6`) · Android | [Product Page](https://lenscript.cn/en/products/pinwake/) · [App Store](https://apps.apple.com/app/id6839090366) |
+| **SolPin** | Free NOAA sun/golden hour/Milky Way planner, offline DEM horizon & 133 photo spots | Pending iOS Review (`v1.2.4`) · Web & Android Live | [Product Page](https://lenscript.cn/en/products/solpin/) · [Web Sun Planner](https://lenscript.cn/en/products/solpin/sun/) |
+| **OvaNote** | Standalone local-first personal wellness journal isolated from photography apps (non-diagnostic) | Pending iOS Review (`v0.2.4`) · Android Live | [Product Page](https://lenscript.cn/en/products/ovanote/) |
+| **ToneDeck 2.0** | 60fps browser-local WebGL2 film darkroom & 3D LUT studio (45 camera Logs · 21 formats) | Live on Web | [tonedeck.lenscript.cn](https://tonedeck.lenscript.cn/) |
+
 ## Community & support
 
 FocaFrame is built and maintained by a single student who loves photography.

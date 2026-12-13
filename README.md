@@ -86,6 +86,23 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 - **产品官网与详细文档**：**[光子方程 FocaFrame 产品页](https://lenscript.cn/products/mark/)** —— 查看平台支持状态、隐私说明与摄影教程。
 - **配套调色暗房**：**[ToneDeck 2.0 电影胶片调色与 3D LUT 工坊](https://tonedeck.lenscript.cn/)**（[中文专区](https://tonedeck.lenscript.cn/zh)）—— 同源本地 WebGL2 调色暗房，45 款相机 Log、66 款 33³ 胶片 LUT，调色完成后无缝衔接 FocaFrame 添加 EXIF 边框。
 
+## 光子方程 Lenscript 全矩阵（9 款核心移动应用 + ToneDeck）
+
+FocaFrame 隶属 **[光子方程 Lenscript](https://lenscript.cn/products/)** 本地优先创作工具矩阵，全线坚持零原片上传与独立隔离架构（其中 7 款 iOS 已上架全球海外 Apple App Store，2 款当前处于 Apple 审核排队中且 Android / 网页版已可用）：
+
+| 产品 | 定位与核心能力 | iOS / 移动端状态 | 官方入口 |
+|---|---|---|---|
+| **专业摄影边框水印 FocaFrame** | 55 款画廊与胶片 EXIF 边框，纯 Rust 引擎，自动剥离 GPS | 已上架海外 App Store (`v1.1.3`) · 网页/Android 可用 | [网页版](https://mark.lenscript.cn/) · [App Store](https://apps.apple.com/app/id6832382348) |
+| **掌镜 Zlens** | 166 款五品牌机身无线遥控、实时监看、26 款 LUT 与 RAW 原图回传 | 已上架海外 App Store (`v0.0.57`) · Android 可用 | [产品页](https://lenscript.cn/products/zlens/) · [App Store](https://apps.apple.com/app/id6829698468) |
+| **尼家监视器 Zimuth** | Apache-2.0 开源尼康 Z 机身 Wi-Fi / USB-C / UVC 专业监视器（实测 ZR/Z9/Z5II） | 已上架海外 App Store (`v1.0.0`) · Android 可用 | [产品页](https://lenscript.cn/products/zimuth/) · [App Store](https://apps.apple.com/app/id6840709103) |
+| **口袋云台 Zpocket** | 独立随身云台无线监看、提词器与批处理 LUT（实测 Pocket 4 Pro/4/3/Nano） | 已上架海外 App Store (`v0.4.4`) · Android 可用 | [产品页](https://lenscript.cn/products/zpocket/) · [App Store](https://apps.apple.com/app/id6840709651) |
+| **咔位 KataPose** | 34 场景 108 套 AR 水彩人像轮廓跟拍、459 条离线语音引导与胶片暗房 | 已上架海外 App Store (`v1.3.4`) · Android 可用 | [产品页](https://lenscript.cn/products/katapose/) · [App Store](https://apps.apple.com/app/id6839091223) |
+| **步迹 PopWalk** | 零后台 GPS 耗电的离线 3D 扫街微缩立体书与 60fps 漫步视频 | 已上架海外 App Store (`v1.1.3`) · Android 可用 | [产品页](https://lenscript.cn/products/buji/) · [App Store](https://apps.apple.com/app/id6840709245) |
+| **点醒 PinWake** | 30+ 平台外链解析 + 10 图批量 OCR 地点收藏与 200 米顺路地理围栏提醒 | 已上架海外 App Store (`v1.0.6`) · Android 可用 | [产品页](https://lenscript.cn/products/pinwake/) · [App Store](https://apps.apple.com/app/id6839090366) |
+| **光位 SolPin** | NOAA 日出日落/黄金蓝调/银河核心规划与全球 133 机位方位角 | iOS 审核排队中 (`v1.2.4`) · 网页规划器与 Android 可用 | [产品页](https://lenscript.cn/products/solpin/) · [免费网页日照](https://lenscript.cn/products/solpin/sun/) |
+| **暖泡 OvaNote** | 与摄影工具完全隔离的独立本机健康记录应用（19 项激素换算、离线 OCR、AES-256 备份，非医疗器械） | iOS 审核排队中 (`v0.2.4`) · Android 可用 | [产品页](https://lenscript.cn/products/ovanote/) |
+| **ToneDeck 2.0** | 60fps 浏览器本地 WebGL2 电影胶片调色与 3D LUT 工坊（45 相机 Log · 21 种格式） | Web 网页版已上线 | [tonedeck.lenscript.cn](https://tonedeck.lenscript.cn/zh) |
+
 ## 交流与支持
 
 专业摄影边框水印 FocaFrame 由一名热爱摄影的学生独立开发和维护。
