@@ -6,7 +6,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/在线使用-mark.lenscript.cn-brightgreen)](https://mark.lenscript.cn/)
-[![App Store](https://img.shields.io/badge/App%20Store-FocaFrame%20iOS%20v1.1.3%20(%E6%B5%B7%E5%A4%96%E5%8C%BA)-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6832382348)
+[![App Store](https://img.shields.io/badge/App%20Store-FocaFrame%20iOS%20v1.1.5%20(%E6%B5%B7%E5%A4%96%E5%8C%BA)-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6832382348)
 [![QQ群](https://img.shields.io/badge/QQ%E7%BE%A4-824558022-12B7F5)](#交流与支持)
 
 **[English](README.en.md)** ｜ 简体中文
@@ -14,7 +14,7 @@
 **这是专业摄影边框水印 FocaFrame 的展示仓库**（只放介绍与图片，不含源代码）。
 使用问题、建议与样片交流请到 **[本仓库的 Issues](https://github.com/zhousodo/MarkLenscript/issues)**。
 
-**在线使用：[mark.lenscript.cn](https://mark.lenscript.cn/)**（[English](https://mark.lenscript.cn/en/)） ｜ **iOS / iPadOS（v1.1.3）：[Apple App Store（海外区）](https://apps.apple.com/app/id6832382348)** ｜ **光子方程官网：[lenscript.cn](https://lenscript.cn/)** ｜ **免费摄影实验室：[lenscript.cn/lab/](https://lenscript.cn/lab/)** ｜ **配套暗房调色：[ToneDeck 2.0](https://tonedeck.lenscript.cn/)**
+**在线使用：[mark.lenscript.cn](https://mark.lenscript.cn/)**（[English](https://mark.lenscript.cn/en/)） ｜ **iOS / iPadOS（v1.1.5）：[Apple App Store（海外区）](https://apps.apple.com/app/id6832382348)** ｜ **光子方程官网：[lenscript.cn](https://lenscript.cn/)** ｜ **10 款免费胶片 LUT：[LUTsHub](https://lutshub.com/free-luts)** ｜ **配套暗房调色：[ToneDeck 2.0](https://tonedeck.lenscript.cn/zh)**
 
 <img src="images/hero.jpg" width="640" alt="专业摄影边框水印 FocaFrame 相机照片 EXIF 水印示例：奶油底签样式，机型、镜头、拍摄参数、日期署名与品牌 Logo">
 
@@ -40,7 +40,7 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 - **桌面应用 `FocaFrame`**（Windows / macOS / Linux，窗口标题：`专业摄影边框水印 FocaFrame`）
 - **本地网页应用**——启动一个小服务，浏览器打开本机地址使用
 - **命令行 CLI**——批量处理、脚本集成
-- **iOS / iPadOS 移动端（v1.1.3）**——**[Apple App Store 下载（海外 / 全球区）](https://apps.apple.com/app/id6832382348)**（注：当前上架于海外 Apple App Store，暂未上架中国大陆区 App Store；9 款经典样式免登录永久免费导出，55 款样式实时预览，原生支持 HEIC 与大屏分栏；中文桌面名：`专业摄影边框水印`，英文默认名：`FocaFrame`）
+- **iOS / iPadOS 移动端（v1.1.5）**——**[Apple App Store 下载（海外 / 全球区）](https://apps.apple.com/app/id6832382348)**（注：当前上架于海外 Apple App Store，暂未上架中国大陆区 App Store；9 款经典样式免登录永久免费导出，55 款样式实时预览，原生支持 HEIC 与大屏分栏；中文桌面名：`专业摄影边框水印`，英文默认名：`FocaFrame`）
 - **Android 移动端**（中文桌面名：`专业摄影边框水印`，英文默认桌面名：`FocaFrame`）
 
 各端共用同一套渲染引擎和样式库，效果一致，只是界面不同。
@@ -82,27 +82,27 @@ Rust 重写、扩展样式与多端支持的衍生项目（Apache-2.0）。
 ## 在线体验与官方入口
 
 - **网页版免费即用**：**[https://mark.lenscript.cn/](https://mark.lenscript.cn/)**（[English](https://mark.lenscript.cn/en/)）—— 浏览器打开即用，无需安装，全部 55 款样式本地 WASM 渲染，照片永不离开设备（[6 款主流 EXIF 边框工具客观对比](https://mark.lenscript.cn/compare/)）。
-- **iOS / iPadOS 官方版（v1.1.3）**：**[Apple App Store（id6832382348）](https://apps.apple.com/app/id6832382348)** —— 原生保留 iPhone HEIC 拍摄参数、相册多图批量导出、9 款经典样式免登录永久免费（注：目前上架于海外 / 全球 Apple App Store，中国大陆区商店暂未上架）。
+- **iOS / iPadOS 官方版（v1.1.5）**：**[Apple App Store（id6832382348）](https://apps.apple.com/app/id6832382348)** —— 原生保留 iPhone HEIC 拍摄参数、相册多图批量导出、9 款经典样式免登录永久免费（注：目前上架于海外 / 全球 Apple App Store，中国大陆区商店暂未上架）。
 - **官网主站与产品专页**：**[光子方程 Lenscript 中文官网](https://lenscript.cn/)**（[海外英文主站 `cameraworkflow.com`](https://cameraworkflow.com/)）· **[FocaFrame 产品专页](https://lenscript.cn/products/mark/)** —— 查看平台支持状态、隐私说明与摄影教程。
-- **配套调色暗房**：**[ToneDeck 2.0 电影胶片调色与 3D LUT 工坊](https://tonedeck.lenscript.cn/)**（[中文专区](https://tonedeck.lenscript.cn/zh) · [买断定价：`¥9.9 / ¥59.9`，海外 `$4.99 / $19.99`](https://tonedeck.lenscript.cn/pricing)）—— 同源本地 WebGL2 调色暗房，45 款相机 Log、66 款 33³ 胶片 LUT，一次性买断零订阅，调色完成后无缝衔接 FocaFrame 添加 EXIF 边框。
+- **配套调色暗房**：**[ToneDeck 2.0 中文调色暗房](https://tonedeck.lenscript.cn/zh)**（买断定价 `¥9.9 / ¥59.9`）· **[LUTsHub 海外主站](https://lutshub.com/)**（[免登录免费领 10 款 `.cube` 胶片 LUT](https://lutshub.com/free-luts) · 海外 `$4.99 / $19.99`）—— 同源本地 WebGL2 调色暗房，182 款影调与 45 款相机 Log，一次性买断零订阅，调色完成后无缝衔接 FocaFrame 添加 EXIF 边框。
 - **18+ 款免费零上传摄影实验室**：**[lenscript.cn/lab/](https://lenscript.cn/lab/)**（[英文直达 `cameraworkflow.com/lab/`](https://cameraworkflow.com/lab/)）—— [AI 元数据与 C2PA 无损剥离器](https://cameraworkflow.com/lab/ai-metadata-remover/)、[浏览器本地快门次数查询](https://lenscript.cn/lab/shutter-count/)、[EXIF / GPS 隐私体检与剥离](https://lenscript.cn/lab/exif/)、[尼康 `.NP3/.YF4` 胶片配方转换](https://cameraworkflow.com/lab/nikon-np3/)、[166 款相机无线协议开放研究](https://lenscript.cn/lab/camera-protocols-2026/)、[SolPin NOAA 日出与银河规划器](https://lenscript.cn/products/solpin/sun/)。
 
-## 光子方程 Lenscript 全矩阵（9 款核心移动应用 + ToneDeck）
+## 光子方程 Lenscript 全矩阵（9 款核心移动应用 + LUTsHub / ToneDeck）
 
-FocaFrame 隶属 **[光子方程 Lenscript](https://lenscript.cn/)** 本地优先创作工具矩阵（[全部产品](https://lenscript.cn/products/)），全线坚持零原片上传与独立隔离架构（其中 7 款 iOS 已上架全球海外 Apple App Store，2 款当前处于 Apple 审核排队中且 Android / 网页版已可用）：
+FocaFrame 隶属 **[光子方程 Lenscript](https://lenscript.cn/)** 本地优先创作工具矩阵（[全部产品](https://lenscript.cn/products/)），全线坚持零原片上传与独立隔离架构（其中 **8 款 iOS 已上架**全球海外 Apple App Store，1 款当前处于 Apple 审核排队中且 Android 可用）：
 
 | 产品 | 定位与核心能力 | iOS / 移动端状态 | 官方入口 |
 |---|---|---|---|
-| **专业摄影边框水印 FocaFrame** | 55 款画廊与胶片 EXIF 边框，纯 Rust 引擎，自动剥离 GPS | 已上架海外 App Store (`v1.1.3`) · 网页/Android 可用 | [网页版](https://mark.lenscript.cn/) · [App Store](https://apps.apple.com/app/id6832382348) |
+| **专业摄影边框水印 FocaFrame** | 55 款画廊与胶片 EXIF 边框，纯 Rust 引擎，自动剥离 GPS | 已上架海外 App Store (`v1.1.5`) · 网页/Android 可用 | [网页版](https://mark.lenscript.cn/) · [App Store](https://apps.apple.com/app/id6832382348) |
 | **掌镜 Zlens** | 166 款五品牌机身无线遥控、实时监看、26 款 LUT 与 RAW 原图回传（`1/166` 索尼 α7C II 硬件 E0 实测 + 165 协议归档） | 已上架海外 App Store (`v0.0.57`) · Android 可用 | [产品页](https://lenscript.cn/products/zlens/) · [App Store](https://apps.apple.com/app/id6829698468) |
-| **尼家监视器 Zimuth** | Apache-2.0 开源尼康 Z 机身 Wi-Fi / USB-C / UVC 专业监视器（实测 ZR/Z9/Z5II） | 已上架海外 App Store (`v1.0.0`) · Android 可用 | [产品页](https://lenscript.cn/products/zimuth/) · [App Store](https://apps.apple.com/app/id6840709103) |
-| **口袋云台 Zpocket** | 独立随身云台无线监看、提词器与批处理 LUT（实测 Pocket 4 Pro/4/3/Nano） | 已上架海外 App Store (`v0.4.4`) · Android 可用 | [产品页](https://lenscript.cn/products/zpocket/) · [App Store](https://apps.apple.com/app/id6840709651) |
+| **尼家监视器 Zimuth** | Apache-2.0 开源尼康 Z 机身 Wi-Fi / USB-C / UVC 专业监视器（实测 ZR/Z9/Z5II） | 已上架海外 App Store (`v1.0.1`) · Android 可用 | [产品页](https://lenscript.cn/products/zimuth/) · [App Store](https://apps.apple.com/app/id6840709103) |
+| **口袋云台 Zpocket** | 独立随身云台无线监看、提词器与批处理 LUT（实测 Pocket 4 Pro/4/3/Nano） | 已上架海外 App Store (`v0.4.5`) · Android 可用 | [产品页](https://lenscript.cn/products/zpocket/) · [App Store](https://apps.apple.com/app/id6840709651) |
+| **光位 SolPin** | NOAA 日出日落/黄金蓝调/银河核心规划与全球 133 机位方位角 | 已上架海外 App Store (`v1.2.4`) · 网页/Android 可用 | [产品页](https://lenscript.cn/products/solpin/) · [App Store](https://apps.apple.com/app/id6839016077) |
 | **咔位 KataPose** | 34 场景 108 套 AR 水彩人像轮廓跟拍、459 条离线语音引导与胶片暗房 | 已上架海外 App Store (`v1.3.4`) · Android 可用 | [产品页](https://lenscript.cn/products/katapose/) · [App Store](https://apps.apple.com/app/id6839091223) |
-| **步迹 PopWalk** | 零后台 GPS 耗电的离线 3D 扫街微缩立体书与 60fps 漫步视频 | 已上架海外 App Store (`v1.1.3`) · Android 可用 | [产品页](https://lenscript.cn/products/buji/) · [App Store](https://apps.apple.com/app/id6840709245) |
+| **步迹 PopWalk** | 零后台 GPS 耗电的离线 3D 扫街微缩立体书与 60fps 漫步视频 | 已上架海外 App Store (`v1.1.4`) · Android 可用 | [产品页](https://lenscript.cn/products/buji/) · [App Store](https://apps.apple.com/app/id6840709245) |
 | **点醒 PinWake** | 30+ 平台外链解析 + 10 图批量 OCR 地点收藏与 200 米顺路地理围栏提醒 | 已上架海外 App Store (`v1.0.6`) · Android 可用 | [产品页](https://lenscript.cn/products/pinwake/) · [App Store](https://apps.apple.com/app/id6839090366) |
-| **光位 SolPin** | NOAA 日出日落/黄金蓝调/银河核心规划与全球 133 机位方位角 | iOS 审核排队中 (`v1.2.4`) · 网页规划器与 Android 可用 | [产品页](https://lenscript.cn/products/solpin/) · [免费网页日照](https://lenscript.cn/products/solpin/sun/) |
 | **暖泡 OvaNote** | 与摄影工具完全隔离的独立本机健康记录应用（19 项激素换算、离线 OCR、AES-256 备份，非医疗器械） | iOS 审核排队中 (`v0.2.4`) · Android 可用 | [产品页](https://lenscript.cn/products/ovanote/) |
-| **ToneDeck 2.0** | 60fps 浏览器本地 WebGL2 电影胶片调色与 3D LUT 工坊（45 相机 Log · 21 种格式 · `¥9.9/¥59.9` 或 `$4.99/$19.99` 一次性买断） | Web 网页版已上线 | [tonedeck.lenscript.cn](https://tonedeck.lenscript.cn/zh) |
+| **LUTsHub / ToneDeck** | 60fps 浏览器本地 WebGL2 电影胶片调色与 3D LUT 工坊（10 款免费 `.cube` + 182 影调 · `¥9.9/¥59.9` 或 `$4.99/$19.99` 一次性买断） | Web 网页版已上线 | [lutshub.com](https://lutshub.com/) · [tonedeck.lenscript.cn](https://tonedeck.lenscript.cn/zh) |
 
 ## 交流与支持
 

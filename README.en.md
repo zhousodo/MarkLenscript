@@ -6,7 +6,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/try%20online-mark.lenscript.cn-brightgreen)](https://mark.lenscript.cn/en/)
-[![App Store](https://img.shields.io/badge/App%20Store-FocaFrame%20iOS%20v1.1.3-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6832382348)
+[![App Store](https://img.shields.io/badge/App%20Store-FocaFrame%20iOS%20v1.1.5-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6832382348)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-824558022-12B7F5)](#community--support)
 
 **中文版说明请看 [README.md](README.md)**
@@ -14,7 +14,7 @@
 **This is the showcase repository for FocaFrame** (README and images only, no source code).
 Questions, feedback and sample sharing go to **[this repository's Issues](https://github.com/zhousodo/MarkLenscript/issues)**.
 
-**Try online (English): [mark.lenscript.cn/en/](https://mark.lenscript.cn/en/)** ([中文版](https://mark.lenscript.cn/)) · **iOS / iPadOS (v1.1.3): [Apple App Store](https://apps.apple.com/app/id6832382348)** · **Global Hub: [cameraworkflow.com](https://cameraworkflow.com/)** · **18+ Free Lab Tools: [cameraworkflow.com/lab/](https://cameraworkflow.com/lab/)** · **AI/C2PA Metadata Remover: [cameraworkflow.com/lab/ai-metadata-remover/](https://cameraworkflow.com/lab/ai-metadata-remover/)** · **Film Grading Studio: [ToneDeck 2.0](https://tonedeck.lenscript.cn/)**
+**Try online (English): [mark.lenscript.cn/en/](https://mark.lenscript.cn/en/)** ([中文版](https://mark.lenscript.cn/)) · **iOS / iPadOS (v1.1.5): [Apple App Store](https://apps.apple.com/app/id6832382348)** · **Global Hub: [cameraworkflow.com](https://cameraworkflow.com/)** · **10 Free Film LUTs: [LUTsHub](https://lutshub.com/free-luts)** · **18+ Free Lab Tools: [cameraworkflow.com/lab/](https://cameraworkflow.com/lab/)** · **AI/C2PA Metadata Remover: [cameraworkflow.com/lab/ai-metadata-remover/](https://cameraworkflow.com/lab/ai-metadata-remover/)**
 
 <img src="images/hero.jpg" width="640" alt="FocaFrame photo EXIF border example: cream caption style with camera model, lens, exposure parameters, date, signature and brand mark">
 
@@ -44,7 +44,7 @@ Rust rewrite with more styles and multi-platform support (Apache-2.0).
 - **Desktop app (`FocaFrame`)** (Windows / macOS / Linux, built with Tauri)
 - **Local web app** — start a small local server and use it from your browser
 - **Command-line tool** — batch processing and scripting
-- **iOS & iPadOS app (v1.1.3)** — **[Download on Apple App Store](https://apps.apple.com/app/id6832382348)** (all 55 styles live preview, 9 classic styles free forever with no login, native HEIC EXIF retention, and responsive iPad darkroom)
+- **iOS & iPadOS app (v1.1.5)** — **[Download on Apple App Store](https://apps.apple.com/app/id6832382348)** (all 55 styles live preview, 9 classic styles free forever with no login, native HEIC EXIF retention, and responsive iPad darkroom)
 - **Android app** (`FocaFrame` / `专业摄影边框水印`)
 
 All clients share the same rendering engine and style catalog. Same output, different
@@ -88,27 +88,27 @@ metadata, and no device identifier is stored on your machine.
 ## Try it online & official links
 
 - **Free Web App (WebAssembly)**: **[https://mark.lenscript.cn/en/](https://mark.lenscript.cn/en/)** ([中文](https://mark.lenscript.cn/)) — open in any browser, no install needed, all 55 styles processed locally with zero uploads ([Honest 6-Tool EXIF Frame Comparison](https://mark.lenscript.cn/en/compare/)).
-- **iOS / iPadOS App (v1.1.3)**: **[Apple App Store (`id6832382348`)](https://apps.apple.com/app/id6832382348)** — native HEIC EXIF retention, multi-photo batch export, and 9 free-forever classic styles (no login required; global storefronts outside Mainland China).
+- **iOS / iPadOS App (v1.1.5)**: **[Apple App Store (`id6832382348`)](https://apps.apple.com/app/id6832382348)** — native HEIC EXIF retention, multi-photo batch export, and 9 free-forever classic styles (no login required; global storefronts outside Mainland China).
 - **Official Product Page & Global Hub**: **[cameraworkflow.com](https://cameraworkflow.com/)** ([简体中文官网](https://lenscript.cn/)) · **[FocaFrame Product Guide](https://cameraworkflow.com/products/mark/)** — full platform availability, privacy details, and framing guides.
-- **Companion Film Grading Studio**: **[ToneDeck 2.0 (`tonedeck.lenscript.cn`)](https://tonedeck.lenscript.cn/)** — 100% browser-local WebGL2 film darkroom (45 camera Log spaces, ACES 1.3 + MIT AgX, 66 33³ LUTs, 21 export formats; optional **`$4.99` Creator Pack / `$19.99` Founder Lifetime** one-time buyout, CN `¥9.9 / ¥59.9`, zero subscriptions — see [8-Tool Film Emulation Comparison](https://tonedeck.lenscript.cn/compare/best-film-emulation-tools-2026)).
+- **Companion Film LUT Studio**: **[LUTsHub (`lutshub.com`)](https://lutshub.com/)** ([10 Free `.cube` LUTs — No Sign-Up](https://lutshub.com/free-luts) · [Live Browser LUT Preview](https://lutshub.com/lut-preview)) & **[ToneDeck 2.0 (CN)](https://tonedeck.lenscript.cn/zh)** — 100% browser-local WebGL2 film darkroom (182 film & camera Log looks, 45 camera Log spaces, 21 export formats; optional **`$4.99` Creator Pack / `$19.99` Founder Lifetime** one-time buyout, CN `¥9.9 / ¥59.9`, zero subscriptions).
 - **18+ Free Zero-Upload Photography Lab Tools**: **[cameraworkflow.com/lab/](https://cameraworkflow.com/lab/)** — [AI Metadata & C2PA Lossless Remover](https://cameraworkflow.com/lab/ai-metadata-remover/), [Browser Shutter Count Checker](https://cameraworkflow.com/lab/shutter-count/), [EXIF/GPS Privacy Inspector](https://cameraworkflow.com/lab/exif/), [Nikon `.NP3/.YF4` Recipe Converter](https://cameraworkflow.com/lab/nikon-np3/), [Custom Shutter Sound Creator](https://cameraworkflow.com/lab/shutter-sound/), [166-Camera Wireless Protocol Study (CC-BY-4.0)](https://cameraworkflow.com/lab/camera-protocols-2026/), and [SolPin NOAA Sun & Milky Way Planner](https://cameraworkflow.com/products/solpin/sun/).
 
-## Lenscript Ecosystem (9 Mobile Apps + ToneDeck 2.0)
+## Lenscript Ecosystem (9 Mobile Apps + LUTsHub / ToneDeck)
 
-FocaFrame is part of the **[Lenscript / CameraWorkflow.com](https://cameraworkflow.com/)** local-first software matrix ([all products](https://cameraworkflow.com/products/) — 7 mobile apps currently live on global Apple App Store storefronts outside Mainland China; 2 currently pending Apple App Store review with Android/Web available):
+FocaFrame is part of the **[Lenscript / CameraWorkflow.com](https://cameraworkflow.com/)** local-first software matrix ([all products](https://cameraworkflow.com/products/) — **8 mobile apps live** on global Apple App Store storefronts outside Mainland China; 1 currently pending Apple App Store review with Android available):
 
 | App | What it does | iOS / Platform Status | Official Links |
 |---|---|---|---|
-| **FocaFrame** | 55 gallery & film EXIF photo borders via pure-Rust engine with mandatory GPS strip | Live on Global App Store (`v1.1.3`) · Web / Android | [Web](https://mark.lenscript.cn/en/) · [App Store](https://apps.apple.com/app/id6832382348) |
+| **FocaFrame** | 55 gallery & film EXIF photo borders via pure-Rust engine with mandatory GPS strip | Live on Global App Store (`v1.1.5`) · Web / Android | [Web](https://mark.lenscript.cn/en/) · [App Store](https://apps.apple.com/app/id6832382348) |
 | **Zlens** | 166-camera wireless remote, live view LUT monitor & full-size RAW transfer (`1/166` Sony α7C II E0 hardware-verified + 165 protocol-archived) | Live on Global App Store (`v0.0.57`) · Android | [Product Page](https://cameraworkflow.com/products/zlens/) · [App Store](https://apps.apple.com/app/id6829698468) |
-| **Zimuth** | Apache-2.0 Nikon Z Wi-Fi / USB-C / UVC field monitor (hardware-verified on ZR, Z9, Z5II) | Live on Global App Store (`v1.0.0`) · Android | [Product Page](https://cameraworkflow.com/products/zimuth/) · [App Store](https://apps.apple.com/app/id6840709103) |
-| **Zpocket** | Independent wireless monitor, teleprompter & LUT studio for Osmo Pocket 4 Pro/4/3/Nano | Live on Global App Store (`v0.4.4`) · Android | [Product Page](https://cameraworkflow.com/products/zpocket/) · [App Store](https://apps.apple.com/app/id6840709651) |
+| **Zimuth** | Apache-2.0 Nikon Z Wi-Fi / USB-C / UVC field monitor (hardware-verified on ZR, Z9, Z5II) | Live on Global App Store (`v1.0.1`) · Android | [Product Page](https://cameraworkflow.com/products/zimuth/) · [App Store](https://apps.apple.com/app/id6840709103) |
+| **Zpocket** | Independent wireless monitor, teleprompter & LUT studio for Osmo Pocket 4 Pro/4/3/Nano | Live on Global App Store (`v0.4.5`) · Android | [Product Page](https://cameraworkflow.com/products/zpocket/) · [App Store](https://apps.apple.com/app/id6840709651) |
+| **SolPin** | Offline NOAA sun/golden hour/Milky Way planner, 3D compass horizon & 133 photo spots | Live on Global App Store (`v1.2.4`) · Web & Android | [Product Page](https://cameraworkflow.com/products/solpin/) · [App Store](https://apps.apple.com/app/id6839016077) |
 | **KataPose** | 108 live AR portrait pose guides across 34 scenes, 459 offline voice cues & film darkroom | Live on Global App Store (`v1.3.4`) · Android | [Product Page](https://cameraworkflow.com/products/katapose/) · [App Store](https://apps.apple.com/app/id6839091223) |
-| **PopWalk** | Offline 3D miniature street photo-walk journal & 60fps reels from camera roll EXIF | Live on Global App Store (`v1.1.3`) · Android | [Product Page](https://cameraworkflow.com/products/buji/) · [App Store](https://apps.apple.com/app/id6840709245) |
+| **PopWalk** | Offline 3D miniature street photo-walk journal & 60fps reels from camera roll EXIF | Live on Global App Store (`v1.1.4`) · Android | [Product Page](https://cameraworkflow.com/products/buji/) · [App Store](https://apps.apple.com/app/id6840709245) |
 | **PinWake** | Saved-place map (30+ platform link parsing + 10-screenshot OCR) & 200m walking radar | Live on Global App Store (`v1.0.6`) · Android | [Product Page](https://cameraworkflow.com/products/pinwake/) · [App Store](https://apps.apple.com/app/id6839090366) |
-| **SolPin** | Free NOAA sun/golden hour/Milky Way planner, offline DEM horizon & 133 photo spots | Pending iOS Review (`v1.2.4`) · Web & Android Live | [Product Page](https://cameraworkflow.com/products/solpin/) · [Web Sun Planner](https://cameraworkflow.com/products/solpin/sun/) |
 | **OvaNote** | Standalone local-first personal wellness journal isolated from photography apps (non-diagnostic) | Pending iOS Review (`v0.2.4`) · Android Live | [Product Page](https://cameraworkflow.com/products/ovanote/) |
-| **ToneDeck 2.0** | 60fps browser-local WebGL2 film darkroom & 3D LUT studio (45 camera Logs · 21 formats · `$4.99/$19.99` buyout) | Live on Web | [tonedeck.lenscript.cn](https://tonedeck.lenscript.cn/) |
+| **LUTsHub / ToneDeck** | 60fps browser-local WebGL2 film darkroom & 3D LUT gallery (10 free `.cube` LUTs, 182 looks, 45 camera Logs · `$4.99/$19.99` buyout) | Live on Web | [lutshub.com](https://lutshub.com/) · [Free LUTs](https://lutshub.com/free-luts) · [ToneDeck CN](https://tonedeck.lenscript.cn/zh) |
 
 ## Community & support
 
@@ -118,7 +118,7 @@ FocaFrame is built and maintained by **[Lenscript (光子方程) / CameraWorkflo
 - **QQ Community (CN)**: `824558022` — questions, feedback, troubleshooting, and sample sharing.
 - **Support Independent Development**:
   - Star **[github.com/zhousodo/MarkLenscript](https://github.com/zhousodo/MarkLenscript)** ⭐ to help other photographers discover the tool.
-  - Try the optional one-time buyout in **[FocaFrame iOS (`id6832382348`)](https://apps.apple.com/app/id6832382348)** or **[ToneDeck 2.0 Film LUT Studio](https://tonedeck.lenscript.cn/pricing)** (`$4.99` Creator Pack / `$19.99` Founder Lifetime, zero subscriptions).
+  - Try the optional one-time buyout in **[FocaFrame iOS (`id6832382348`)](https://apps.apple.com/app/id6832382348)** or grab **[10 Free Film LUTs on LUTsHub](https://lutshub.com/free-luts)** (`$4.99` Creator Pack / `$19.99` Founder Lifetime, zero subscriptions).
 
 The web and CLI editions stay free to use. Optional tipping (China regional WeChat / Alipay) unlocks nothing — every free feature stays available either way. Minors should ask a guardian first.
 
